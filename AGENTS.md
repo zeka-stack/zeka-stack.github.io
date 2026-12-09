@@ -1,6 +1,3 @@
-<claude-mem-context>
-# Memory Context
-
 # [zeka-stack.github.io] recent context, 2026-05-04 8:03pm GMT+8
 
 No previous sessions found.
@@ -25,7 +22,8 @@ pnpm run preview
 pnpm run sync
 ```
 
-`package.json` 同时提供了 npm 脚本；仓库中存在 `pnpm-lock.yaml` 和 `package-lock.json`，优先遵循用户当前使用的包管理器。未明确时，优先使用 `pnpm`。
+`package.json` 同时提供了 npm 脚本；仓库中存在 `pnpm-lock.yaml` 和 `package-lock.json`，优先遵循用户当前使用的包管理器。未明确时，优先使用
+`pnpm`。
 
 ## 项目结构
 
